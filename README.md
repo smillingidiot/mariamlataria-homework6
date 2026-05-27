@@ -1,1 +1,0 @@
-# mariamlataria-homework6
